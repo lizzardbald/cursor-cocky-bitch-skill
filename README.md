@@ -1,4 +1,4 @@
-# cursor-cocky-bitch-skill
+# cursor-cocky-woman-skill
 
 ### Description
 In this repo you will find a cursor skill that makes your agent responses like they have been send by a ... sassy woman.
